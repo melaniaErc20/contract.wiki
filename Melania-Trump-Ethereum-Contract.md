@@ -1,4 +1,4 @@
-Welcome to Melania Trumps world on the blockchain.
+# Melania Trump
 
-The is not affiliated with Melania Trump in any way or form.
+This article will take a tour of the Smart Contract of $MELANIA (Melania Trump) the fan/parody token which is part of the MAGA movement.
 
